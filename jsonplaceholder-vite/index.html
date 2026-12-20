@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101827" />
+    <title>TaskFlow — Usuários e tarefas</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="TaskFlow início"><span class="brand-mark">✓</span> taskflow</a>
+        <span class="api-status"><i></i> API conectada</span>
+      </header>
+      <main class="container">
+        <section class="hero">
+          <div><p class="eyebrow">PAINEL DE CONTROLE</p><h1>Gerencie usuários<br><span>e suas tarefas.</span></h1><p class="subtitle">Explore os usuários da API e acompanhe os to-dos de cada um em um só lugar.</p></div>
+          <div class="hero-art" aria-hidden="true"><div class="art-card card-one">✓ <span>Planejar projeto</span></div><div class="art-card card-two">◷ <span>Organizar rotina</span></div><div class="art-orb"></div></div>
+        </section>
+        <section class="stats" aria-label="Resumo">
+          <article class="stat"><span class="stat-icon purple">♙</span><div><strong id="user-count">—</strong><small>Usuários</small></div></article>
+          <article class="stat"><span class="stat-icon green">✓</span><div><strong id="todo-count">—</strong><small>Tarefas encontradas</small></div></article>
+          <article class="stat"><span class="stat-icon orange">◷</span><div><strong id="done-count">—</strong><small>Concluídas</small></div></article>
+        </section>
+        <section class="workspace">
+          <div class="section-heading"><div><p class="eyebrow">SEU ESPAÇO</p><h2>Usuários</h2><p class="section-description">Selecione uma pessoa para visualizar suas tarefas.</p></div><div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar usuário..." aria-label="Buscar usuário"></div></div>
+          <div id="feedback" class="feedback" role="status">Carregando usuários...</div>
+          <div class="content-grid"><div id="user-list" class="user-list" aria-label="Lista de usuários"></div><section class="tasks-panel"><div class="tasks-header"><div><p class="eyebrow">DETALHES</p><h3 id="tasks-title">Selecione um usuário</h3></div><span id="task-progress" class="progress-label"></span></div><div id="tasks-content" class="tasks-content"><div class="empty-state"><span>☝</span><strong>Nenhum usuário selecionado</strong><p>Escolha alguém na lista ao lado para ver suas tarefas.</p></div></div></section></div>
+        </section>
+        <footer>Dados fornecidos por <a href="https://jsonplaceholder.typicode.com/" target="_blank" rel="noreferrer">JSONPlaceholder</a> · Projeto demonstrativo com Vite.js</footer>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
